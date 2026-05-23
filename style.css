@@ -1,0 +1,147 @@
+/* ------ RESET BASIQUE ------ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* ------ CONTAINER PRINCIPAL ------ */
+body {
+  background: #f0f2f5;
+  /* display: flex; */
+  /* justify-content: center; */
+  margin-top: 50px;
+}
+
+/* .container {
+  width: 482px;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  /* display: flex;
+  gap: 2rem; */
+*
+
+/* Code_Ko///////////////////////////////////////////////////////// */
+.container {
+  display: flex;
+
+  justify-content: space-evenly;
+  align-items: center;
+}
+.input-container {
+  width: 482px;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  /* margin-bottom: 32rem; */
+}
+.todoList {
+  border: 1px red solid;
+  overflow-y: auto;
+  max-height: 474px;
+  padding: 1rem;
+}
+
+/* Code_Ko///////////////////////////////////////////////////////// */
+
+/* ------ TITRE ------ */
+.container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* ------ INPUTS ------ */
+/* .input-container { */
+/* display: flex; */
+/* gap: 10px;
+  margin-bottom: 20px;
+} */
+
+/* .inputClass {
+  gap: 1rem;
+} */
+.input-container input[type="text"] {
+  flex: 1;
+  padding: 14px;
+  border: 2px solid #cfcfcf;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: 0.3s;
+  width: 326px;
+}
+
+.input-container input[type="text"]:focus {
+  border-color: #6a96ff;
+  outline: none;
+}
+
+.input-container #addBtn {
+  padding: 16px 18px;
+  border: none;
+  background: #6a96ff;
+  color: white;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+  width: 65px;
+  margin-left: 3px;
+}
+
+.input-container #addBtn:hover {
+  background: #567de0;
+}
+
+/* ------ LISTE ------ */
+.todoList {
+  list-style: none;
+}
+
+.todoList li {
+  background: #b05858;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+  width: 395px;
+}
+
+.todoList li:hover {
+  background: #ececec;
+}
+
+/* Texte de la tâche */
+.todoList li p {
+  font-size: 16px;
+  color: #444;
+  margin: 0;
+}
+
+/* ------ BOUTON SUPPRIMER (si tu l'ajoutes plus tard) ------ */
+.todoList li button {
+  padding: 6px 10px;
+  border: none;
+  /* background: #ff5c5c; */
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.todoList li button:hover {
+  background: #e64848;
+}
+/* .btn-container {
+  display: flex;
+  gap: 8px;
+} */
+/* entre edit et delete  */

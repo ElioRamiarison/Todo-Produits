@@ -1,0 +1,13 @@
+/* body {
+  background: rgb(39 147 152);
+} */
+.jiaby {
+  background-color: rgb(59, 59, 156);
+  height: 119vh;
+}
+.input {
+  font-size: 2rem;
+}
+.input [type="checkbox"] {
+  cursor: pointer;
+}
